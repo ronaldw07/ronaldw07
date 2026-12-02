@@ -16,6 +16,7 @@ I'm a **Computer Science + Informatics** student at **UC Irvine**. I like buildi
 
 ## 💼 Currently
 
+- 🔔 **Founder & Engineer, [Chora](https://getchora.vercel.app/)** — macOS notch app, 29 releases since Sept 2026
 - 🔬 **Applied ML Fellow, Chewy AI Studio** — evaluating classifiers for AI-generated text detection under adversarial paraphrasing
 - 📱 **Product & Software Engineer, Framelight AI** — real-time camera guidance and gesture control in React Native, shipped to 100+ beta testers
 - 🤖 **AI/ML Fellow, Break Through Tech** — ai/ml pipelines and mentorship
@@ -23,14 +24,14 @@ I'm a **Computer Science + Informatics** student at **UC Irvine**. I like buildi
 
 ---
 
-## 🔔 Featured Project: Chora
+## 🔔 Building: Chora
 
 **[Chora](https://getchora.vercel.app/)** turns the MacBook notch into a place to get small things done: a per-app volume mixer, a calendar you can edit, a timer and a music player, one glance away. I lead it end to end, from deciding what belongs in the notch to designing each tab, building it in Swift, and shipping it.
 
 - **Product call:** the notch is the most visible space on a Mac and most apps leave it empty, while everyday controls are scattered across apps. Chora's rule is one glance, one action: if it needs a full window, it doesn't go in the notch.
 - **Shipped steadily:** 29 versions since September 2026, each with a plain-language changelog that becomes the in-app update note and the website's "What's new".
 - **Runs its own release pipeline:** signed builds and in-app auto-updates, so every fix reaches users without a reinstall.
-- **Roadmap from users:** a public "Coming soon" list, a feedback form and a Discord decide what gets built next.
+- **Roadmap from users:** iterated with 50+ testers through interviews, a feedback form and Discord; their requests set the roadmap, shown in a public "Coming soon" list.
 - **Latest:** up to five timers running at once with the soonest one in the closed notch, stopwatch laps, an adjustable close delay, and a visualizer that follows you across output devices, and hardened security (copied passwords are never saved), on top of a calendar where every edit saves instantly with one Undo that reaches Google too.
 
 **[Website](https://getchora.vercel.app/)** · **[Download](https://github.com/ronaldw07/boring.notch/releases/latest/download/Chora.dmg)** · **[Source](https://github.com/ronaldw07/boring.notch)** · *Built on the open-source [boring.notch](https://github.com/TheBoredTeam/boring.notch).*
@@ -40,6 +41,8 @@ I'm a **Computer Science + Informatics** student at **UC Irvine**. I like buildi
   <img src="https://getchora.vercel.app/shots/calendar.png" width="32%" />
   <img src="https://getchora.vercel.app/shots/music.png" width="32%" />
 </p>
+
+> "The notch, and especially the calendar, has been very useful." — Jayden, Chora tester
 
 ---
 
