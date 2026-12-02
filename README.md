@@ -17,9 +17,8 @@ I'm a **Computer Science + Informatics** student at **UC Irvine**. I like buildi
 ## 💼 Currently
 
 - 🔔 **Founder & Engineer, [Chora](https://getchora.vercel.app/)** — macOS notch app, 29 releases since Sept 2026
-- 🔬 **Applied ML Fellow, Chewy AI Studio** — evaluating classifiers for AI-generated text detection under adversarial paraphrasing
+- 🔬 **AI/ML Fellow, Break Through Tech AI Studio × Chewy** — building an AI-generated text detector on HC3; leakage-safe dataset done, moving into modeling and a paraphrase-robustness experiment
 - 📱 **Product & Software Engineer, Framelight AI** — real-time camera guidance and gesture control in React Native, shipped to 100+ beta testers
-- 🤖 **AI/ML Fellow, Break Through Tech** — ai/ml pipelines and mentorship
 - 🗓️ **Software Contributor, AntAlmanac** — UC Irvine's course scheduling tool
 
 ---
@@ -48,8 +47,14 @@ I'm a **Computer Science + Informatics** student at **UC Irvine**. I like buildi
 
 ## 🚀 Projects
 
+- [**Spot the Bot**](https://github.com/Break-Through-Tech/Chewy-1A-spot-the-bot-detecting-ai-generated-text)
+  *Team project with Chewy: human vs. AI text detection on HC3, with question-grouped splits and zero train/test overlap. I coordinate the 8-person team and wrote the first data exploration notebook.*
+
 - [**Mindtrail**](https://github.com/ronaldw07/mindtrail)
-  *Tool-calling research agent with vector-embedded memory; 70% recall@1 on a 130+ test evaluation harness, containerized with Docker.*
+  *Research agent with vector-embedded memory and roadmaps; 70% recall@1 (7/10) on a held-out retrieval eval, 578 tests, containerized with Docker.*
+
+- [**Portfolio**](https://ronaldwen.vercel.app)
+  *This site's case studies on Framelight, Mindtrail, Boring Notch, and Spot the Bot. Next.js, deployed on Vercel.*
 
 - [**FraudGuard**](https://github.com/ronaldw07/FraudGuard)
   *Fraud detection platform with XGBoost, FastAPI, React, and SHAP explainability.*
@@ -61,11 +66,11 @@ I'm a **Computer Science + Informatics** student at **UC Irvine**. I like buildi
 
 ## 🤝 Open Source Contributions
 
-- [**AntAlmanac**](https://github.com/ronaldw07/AntAlmanac)
-  *Course exploration and scheduling tool used by UC Irvine students — active contributor, work in progress.*
+- [**AntAlmanac**](https://github.com/icssc/AntAlmanac)
+  *Course exploration and scheduling tool used by UC Irvine students. Merged [mobile schedule selector](https://github.com/icssc/AntAlmanac/pull/1428) and [standardized mobile breakpoint detection](https://github.com/icssc/AntAlmanac/pull/1432).*
 
-- [**ml-flashpoint**](https://github.com/ronaldw07/ml-flashpoint) — Google's open-source ML checkpointing library
-  *Refactored the Megatron adapter, extracting save logic into a reusable helper (66% fewer lines), and abstracted 5 `torch.distributed` APIs via dependency injection to enable deterministic unit testing across 5 test files.*
+- [**ml-flashpoint**](https://github.com/google/ml-flashpoint) — Google's open-source ML checkpointing library
+  *Merged [#43](https://github.com/google/ml-flashpoint/pull/43) and [#47](https://github.com/google/ml-flashpoint/pull/47). Refactored the Megatron adapter, extracting save logic into a reusable helper (66% fewer lines), and abstracted 5 `torch.distributed` APIs via dependency injection to enable deterministic unit testing across 5 test files.*
 
 ---
 
