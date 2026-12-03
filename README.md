@@ -16,7 +16,7 @@ I'm a **Computer Science + Informatics** student at **UC Irvine**. I like buildi
 
 ## 💼 Currently
 
-- 🔔 **Founder & Engineer, [Chora](https://getchora.vercel.app/)** — macOS notch app, 29 releases since Sept 2026
+- 🔔 **Founder & Engineer, [Chora](https://getchora.vercel.app/)** — macOS notch app, 30 releases since Sept 2026
 - 🔬 **AI/ML Fellow, Break Through Tech AI Studio × Chewy** — building an AI-generated text detector on HC3; leakage-safe dataset done, moving into modeling and a paraphrase-robustness experiment
 - 📱 **Product & Software Engineer, Framelight AI** — real-time camera guidance and gesture control in React Native, shipped to 100+ beta testers
 - 🗓️ **Software Contributor, AntAlmanac** — UC Irvine's course scheduling tool
@@ -28,7 +28,7 @@ I'm a **Computer Science + Informatics** student at **UC Irvine**. I like buildi
 **[Chora](https://getchora.vercel.app/)** turns the MacBook notch into a place to get small things done: a per-app volume mixer, a calendar you can edit, a timer and a music player, one glance away. I lead it end to end, from deciding what belongs in the notch to designing each tab, building it in Swift, and shipping it.
 
 - **Product call:** the notch is the most visible space on a Mac and most apps leave it empty, while everyday controls are scattered across apps. Chora's rule is one glance, one action: if it needs a full window, it doesn't go in the notch.
-- **Shipped steadily:** 29 versions since September 2026, each with a plain-language changelog that becomes the in-app update note and the website's "What's new".
+- **Shipped steadily:** 30 versions since September 2026, each with a plain-language changelog that becomes the in-app update note and the website's "What's new".
 - **Runs its own release pipeline:** signed builds and in-app auto-updates, so every fix reaches users without a reinstall.
 - **Roadmap from users:** iterated with 50+ testers through interviews, a feedback form and Discord; their requests set the roadmap, shown in a public "Coming soon" list.
 - **Latest:** up to five timers running at once with the soonest one in the closed notch, stopwatch laps, an adjustable close delay, and a visualizer that follows you across output devices, and hardened security (copied passwords are never saved), on top of a calendar where every edit saves instantly with one Undo that reaches Google too.
