@@ -16,7 +16,7 @@ I'm a **Computer Science + Informatics** student at **UC Irvine**. I like buildi
 
 ## 💼 Currently
 
-- 🔔 **Founder & Engineer, [Chora](https://getchora.vercel.app/)** — macOS notch app, 30 releases since Sept 2026
+- 🔔 **Founder & Engineer, [Chora](https://getchora.vercel.app/)** — macOS notch app, 31 releases since Sept 2026
 - 🔬 **AI/ML Fellow, Break Through Tech AI Studio × Chewy** — building an AI-generated text detector on HC3; leakage-safe dataset done, moving into modeling and a paraphrase-robustness experiment
 - 📱 **Product & Software Engineer, Framelight AI** — real-time camera guidance and gesture control in React Native, shipped to 100+ beta testers
 - 🗓️ **Software Contributor, AntAlmanac** — UC Irvine's course scheduling tool
